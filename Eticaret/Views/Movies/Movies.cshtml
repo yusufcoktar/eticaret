@@ -1,0 +1,42 @@
+﻿@model List<Movie>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+    <style>   /* stili için bir takım kendime göre ayar yapıyorum */
+        .film
+        {
+            border: 1px solid #000000;
+            margin-bottom: 10px;
+            padding: 10px;
+        }
+        </style>
+</head>
+<body>
+    <h1>Film Lİstesi</h1>
+    <div id="filmler">
+        @foreach (var item in Model)
+        {
+            <div class="film">
+                <p>@item.Title</p>
+                <p>@item.Description</p>
+                <p>@item.Directory</p>
+                <p>
+                    <u1>
+                        @foreach (var player in item.Players)
+                        {
+                            <li>@player</li>
+                        }
+                    </u1>
+                </p>
+            </div>
+        }
+    </div>
+
+
+
+
+
+
+
+</body>
+</html>

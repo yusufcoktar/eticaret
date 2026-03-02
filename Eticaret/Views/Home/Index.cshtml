@@ -1,0 +1,43 @@
+﻿@model Movie 
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+</head>
+<body>
+    <h1>Film Listesi</h1><!-- başlık oldu-->
+    <div id="filmler">
+        <div class="film">
+            <!--VİEW OlARAK KULLANIYORUM -->
+            @* <p>@ViewBag.FilmBasligi</p>
+            <p>@ViewBag.FilmAciklamasi</p>
+            <p>@ViewBag.FilmYonetmeni</p>
+            <p>
+                <u1>
+                    @foreach(var item in ViewBag.Oyuncular)
+                    {
+                        <li>
+                            @item
+                        </li>
+                    }
+                </u1>
+            </p> *@
+
+            <!--MODEL OLARAK KULLANIYORUM -->
+            <p>@Model.Title</p>
+            <p>@Model.Description</p>
+            <p>@Model.Directory</p>
+            <p>
+                <u1>
+                    @foreach (var item in @Model.Players)
+                    {
+                        <li>@item</li>
+                    }
+                </u1>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+
+
